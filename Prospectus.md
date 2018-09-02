@@ -6,7 +6,7 @@
 
 ### Anticipation of Growth Areas
 
-**Josh E:** The anticipated growth I expect to see for myself from this project is becoming more proficient with the Kotlin programming language as that's the language we will be required to use for this project. I also expect to improve my UI and styling skills to help create a smooth user experience within the application.
+**Josh E:** The anticipated growth I expect to see for myself from this project is becoming more proficient with the Kotlin programming language as that's the language we will be required to use. I also expect to improve my UI and styling skills to help create a smooth user experience within the application.
 
 # Project Description
 
