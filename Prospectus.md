@@ -10,6 +10,8 @@
 
 **Josh E:** The anticipated growth I expect to see for myself from this project is becoming more proficient with the Kotlin programming language as that's the language we will be required to use. I also expect to improve my UI and styling skills to help create a smooth user experience within the application.
 
+**Dylan K:** I have very little experience in the mobile app realm. I have used android studio a small amount, but I anticipate a large amount of growth on the small foundation I have with that tool. I will also grow to understand and be comfortable with Kotlin, of which I have no experience with. 
+
 # Project Description
 
 ### Background
