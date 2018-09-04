@@ -6,11 +6,15 @@
 
 **Dylan K:** Dylan is a computer science major. He has interned at Kunz, Leigh and Associates (KL&A) the past two summers as a full stack developer. At KL&A, Dylan worked on the Third Party Liability Electronic Database (TED) Web App for the State of Michigan. Dylan has experience with Java with Spring , Oracle SQL, Javascript with JQuery, HTML and CSS with Bootstrap. 
 
+**Cameron S:** Cameron is a computer science major. While not currently interning at any particular location he programs in his free time (mostly with GML). Most of his experience comes in Java and Python, in the technical field. He has no true experience with Kotlin but has taken two classes related to mobile development with an emphasis on Android in both. This project should add even more knowledge to his Android experience by refamiliarizing himself with Android, but now with Kotlin.
+
 ### Anticipation of Growth Areas
 
 **Josh E:** The anticipated growth I expect to see for myself from this project is becoming more proficient with the Kotlin programming language as that's the language we will be required to use. I also expect to improve my UI and styling skills to help create a smooth user experience within the application.
 
 **Dylan K:** I have very little experience in the mobile app realm. I have used android studio a small amount, but I anticipate a large amount of growth on the small foundation I have with that tool. I will also grow to understand and be comfortable with Kotlin, of which I have no experience with. 
+
+**Cameron S:** Most the the growth I see in myself will be learning the syntax for Kotlin and how it runs, but as I haven't interned anywhere yet, the structure of the project should also prepare me for when I do. This goes with communication, forced deadlines, and a clear understanding of what the finished product should be.
 
 # Project Description
 
