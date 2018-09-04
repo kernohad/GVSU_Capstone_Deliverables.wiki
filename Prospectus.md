@@ -28,12 +28,25 @@ details. This mobile app would connect to the internal Service Express API and h
 customer on-boarding audits and their on-site response processes.
 
 ### Description of Intended Features/Backlog
+1. OCR equipment's barcode and send that data to the Service Express API
+2. Allow the user to lookup equipment by serial number and retrieve its service ticket history, manuals, and other related details.
 
 ### Anticipated Platform / Tooling
-
 * Android Studio using Kotlin
 * Retrofit for accessing the REST API provided by SEI
 * ML Kit from Firebase for scanning and interpreting barcodes
 
 # Relevant Ethical Principles
-
+**1.01.** Accept full responsibility for their own work.
+**3.11.** Ensure adequate documentation, including significant problems discovered and
+solutions adopted, for any project on which they work.
+**3.13.** Be careful to use only accurate data derived by ethical and lawful means, and use it
+only in ways properly authorized.
+**7.03.** Credit fully the work of others and refrain from taking undue credit.
+**7.04.** Review the work of others in an objective, candid, and properly‐documented way.
+**8.02.** Improve their ability to create safe, reliable, and useful quality software at reasonable
+cost and within a reasonable time.
+**8.03.** Improve their ability to produce accurate, informative, and well‐written
+documentation.
+**8.04.** Improve their understanding of the software and related documents on which they
+work and of the environment in which they will be used.
