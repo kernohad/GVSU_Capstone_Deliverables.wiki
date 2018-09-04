@@ -13,6 +13,22 @@
 # Project Description
 
 ### Background
+Service Express strives to ensure they know what exact equipment they need to support,
+where the equipment is located, and its condition. To learn all of this, they send an engineer to
+their customer's data centers to catalog their equipment and register it within the Service Express systems.
+These audit processes are a time consuming and vital to the business. As important as it is, it
+currently happens through a mixture of web apps, a half dozen spreadsheets and a lot of
+emails.
+Through this project, we are building the first generation of the Service Express mobile
+app. This native Android app would allow the service engineers to quickly OCR equipment's
+barcode and provide the engineer a quick and easy way to catalog that equipment into their 
+agreement.
+Additionally, service engineers would be able to utilize the app when they are on site on a call
+to repair a damaged piece of equipment. The app would allow an engineer to lookup
+equipment by serial number and retrieve its service ticket history, manuals, and other related
+details.
+This mobile app would connect to the internal Service Express API and help to streamline their
+customer on-boarding audits and their on-site response processes.
 
 ### Description of Intended Features/Backlog
 
