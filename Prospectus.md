@@ -4,7 +4,7 @@
 
 **Josh E:** Josh is a computer science major. He is currently interning at BluJay Solutions and has experience with a wide variety of languages. His main expertise is with Java, web application development, and Android development. He has previously created an Android application for Twitch.tv streamers, so this experience will be useful for the purpose of this project.
 
-**Dylan K:** Dylan is a computer science major. He has interned at Kunz, Leigh and Associates (KL&A) the past two summers as a full stack developer. At KL&A, Dylan worked on the Third Party Liability Electronic Database (TED) Web App for the State of Michigan. Dylan has experience with Java with Spring , Oracle SQL, Javascript with JQuery, HTML and CSS with Bootstrap. 
+**Dylan K:** Dylan is a computer science major. He has interned at Kunz, Leigh and Associates (KL&A) the past two summers as a full stack developer. At KL&A, Dylan worked on the Third Party Liability Electronic Database (TED) Web App for the State of Michigan. Dylan has experience with Java with Spring, Oracle SQL, Javascript with JQuery, HTML and CSS with Bootstrap. 
 
 **Cameron S:** Cameron is a computer science major. While not currently interning at any particular location he programs in his free time (mostly with GML). Most of his experience comes in Java and Python, in the technical field. He has no true experience with Kotlin but has taken two classes related to mobile development with an emphasis on Android in both. This project should add even more knowledge to his Android experience by refamiliarizing himself with Android, but now with Kotlin.
 
