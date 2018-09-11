@@ -3,6 +3,7 @@
 
 **Deliverables**
 * [Prospectus](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Prospectus)
+* [Feasibility Study](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Feasibility-Study)
 
 **Journals**
 * [Cameron's Journal](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Cameron's-Journal)
