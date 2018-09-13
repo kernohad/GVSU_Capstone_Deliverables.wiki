@@ -1,5 +1,8 @@
 Dylan's Work Log
 ===
+### 9/12/18 (0.5 Hours)
+Kickoff meeting with Service Express to discuss schedules and Sprint 1.
+
 ### 8/31/18 (0.5 Hours)
 Created github deliverables repo and started journal.
 
