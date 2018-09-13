@@ -12,6 +12,6 @@ Put together general sprint schedule based on course schedule and sent to client
 ### 9/4/18 (0.5 Hours)
 Added info to prospectus and began learning Kotlin via reading documentation and online tutorials. 
 
-Total Hours: 1.5
+Total Hours: 2
 ---
 
