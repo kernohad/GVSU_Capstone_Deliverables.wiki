@@ -1,8 +1,5 @@
 Dylan's Work Log
 ===
-### 9/12/18 (0.5 Hours)
-Kickoff meeting with Service Express to discuss schedules and Sprint 1.
-
 ### 8/31/18 (0.5 Hours)
 Created github deliverables repo and started journal.
 
@@ -12,6 +9,12 @@ Put together general sprint schedule based on course schedule and sent to client
 ### 9/4/18 (0.5 Hours)
 Added info to prospectus and began learning Kotlin via reading documentation and online tutorials. 
 
-Total Hours: 2
+### 9/12/18 (0.5 Hours)
+Kickoff meeting with Service Express to discuss schedules and Sprint 1.
+
+### 9/13/18 (2 Hours)
+Got VPN and Bitbucket setup. Cloned the repo and made a test commit and pull request. Talked to SEI about various workflow topics. Worked with GVSU IT on getting VPN access through GVSU network. 
+
+Total Hours: 4
 ---
 
