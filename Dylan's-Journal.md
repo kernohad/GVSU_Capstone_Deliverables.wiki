@@ -15,6 +15,9 @@ Kickoff meeting with Service Express to discuss schedules and Sprint 1.
 ### 9/13/18 (2 Hours)
 Got VPN and Bitbucket setup. Cloned the repo and made a test commit and pull request. Talked to SEI about various workflow topics. Worked with GVSU IT on getting VPN access through GVSU network. 
 
-Total Hours: 4
+### 9/14/18 (1 Hour)
+Mapped SEI Sprints to Course sprints and added them to feasibility study.
+
+Total Hours: 5
 ---
 
