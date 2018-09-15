@@ -26,6 +26,7 @@ Our database structure is going to be dependent on how SEI structures their API.
 ## Work Policies
 
 ## Test Plan
+We plan to use Unit tests for the internal functionality such as the API calls. We also plan to do automated integration testing using the Espresso framework to test our UI components of the app. **//TODO: Do you guys want to use Espresso?? ;)**
 
 ## Deliverables and Milestones
 SEI has decided to run 1 week sprints for this shorter term project to maximize time and communication. They have also created the issues in Jira and put them into sprints. Below is how the SEI sprints will fit into the three sprint schedule for the course, as well as their issues. 
