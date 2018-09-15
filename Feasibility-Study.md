@@ -28,9 +28,45 @@ Our database structure is going to be dependent on how SEI structures their API.
 ## Test Plan
 
 ## Deliverables and Milestones
+SEI has decided to run 1 week sprints for this shorter term project to maximize time and communication. They have also created the issues in Jira and put them into sprints. Below is how the SEI sprints will fit into the three sprint schedule for the course, as well as their issues. 
 
 ### Sprint 1
 
+| **SEI Sprint** | **Issue**                               |
+|----------------|-----------------------------------------|
+| Sprint 1       | Research - Scanning types               |
+|                | Access to Database                      |
+|                | Setup work environment                  |
+| Sprint 2       | Create/Design Login Page                |
+|                | Research - Login Session                |
+|                | Login Credentials                       |
+|                | Display Login Errors                    |
+| Sprint 2       | Design Landing Page                     |
+|                | Create/Find Icons for each function     |
+|                | Route buttons to navigate to each page  |
+
+
 ### Sprint 2
 
+| **SEI Sprint** | **Issue**                                        |
+|----------------|--------------------------------------------------|
+| Sprint 4       | Manually type equipment                          |
+|                | Scanning equipment                               |
+|                | Return part not found                            |
+| Sprint 5       | View last 15 pieces - history                    |
+|                | Ability to add to current audit list             |
+|                | Ability to select which open audit to add to     |
+| Sprint 6       | Design knowledge base page                       |
+|                | Information to display                           |
+|                | Ability to add any part to audit list            |
+| Sprint 7       | Button to open camera                            |
+|                | Design/Display page for audit lists              |
+|                | Ability to add any part to audit list            |
+|                | Ability to delete audit list prior to submission |
+|                | Required fields for submission                   |
+|                | Show service notes                               |
+|                | Error log                                        |
+
+
 ### Sprint 3
+Currently SEI does not have anymore sprints.
