@@ -21,6 +21,9 @@ Mapped SEI Sprints to Course sprints and added them to feasibility study.
 ### 9/15/18 (1 Hour)
 Got Android studio all set up and added to the feasibility study. 
 
+### 9/16/18 (0.25 Hour)
+Edited feasibility study and research into Espresso framework.
+
 Total Hours: 6
 ---
 
