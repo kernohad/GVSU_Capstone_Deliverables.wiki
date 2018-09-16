@@ -12,14 +12,16 @@ Our code is going to be stored on SEI's Bitbucket server and it will have the ty
 Our database structure is going to be dependent on how SEI structures their API. We do not know this information as of the time of this study, but we will be working with SEI to ensure we can properly use their API.
 
 ## System Organization
-
-## What protocol(s) will be used between the system components? Are they standard protocols?  If not, you should document them. 
+The user will log into the Android application and then there we will multiple activities they can use. One activity will allow them to scan a barcode and then decide if they want to send the retrieved information to the SEI API to pull back information regarding the product they just scanned. Another activity will allow the user to manually type a serial number into a search box to retrieve information related to that serial number against the SEI API. There will also be the idea of an audit list to see the history of items scanned.
 
 ## Development 
+All of this project will be developed on our local machines using Android Studio. The only external API we have to use is the one provided by SEI to access information regarding their equipment. All code will be stored on SEI's bitbucket server and managed using our choice of git user interface.
 
 ## Non-trivial Requirements
+**Do we even need this section?**
 
 ## Wireframes
+** Insert images of Josh's sample app for REST calls and barcode scanning, if you guys want to make wireframes feel free :)**
 
 ## Division of Labor
 Our project is being managed by SEI using Jira. There, they have created many issues in week long sprints. These short sprints mean only three or four issues are getting pulled into each one. This makes division of work easy. Given the issues for a sprint, we will evenly divide them into one issue per person based on the developers strengths and the issue requirements. As we finish an issue, we will take another one from the To-Do column in Jira. This will keep an even division of labor as one developer might finish two simple issues, and another only finish one harder issue. The ultimate goal is that everyone is working throughout the entire sprint. Pair programming if the lack of issues makes it necessary.
@@ -28,7 +30,7 @@ Our project is being managed by SEI using Jira. There, they have created many is
 As mentioned, we are using a Bitbucket repository managed by SEI. In that repository, we will be using the master branch as our production branch, which will hold the most polished product. Everyday development will include a branch per issue (following the label/issue-number-Issue-title convention) on our local machines, which will lead to a pull request into a branch called master-dev when stable and ready to test. Before approving the pull request into master-dev, we will peer review each others work. At the end of each sprint, we will create a pull request for master-dev into master. At this time, SEI will do a code review before approving the pull request into master. 
 
 ## Test Plan
-We plan to use Unit tests for the internal functionality such as the API calls. We also plan to do automated integration testing using the Espresso framework to test our UI components of the app. **//TODO: Do you guys want to use Espresso?? ;)**
+We plan to use Unit tests for the internal functionality such as the API calls. We also plan to do automated integration testing using the Espresso framework to test our UI components of the app (if we have the time necessary to do so).
 
 ## Deliverables and Milestones
 SEI has decided to run 1 week sprints for this shorter term project to maximize time and communication. They have also created the issues in Jira and put them into sprints. Below is how the SEI sprints will fit into the three sprint schedule for the course, as well as their issues. 
