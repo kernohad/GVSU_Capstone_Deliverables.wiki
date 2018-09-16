@@ -20,7 +20,7 @@ All of this project will be developed on our local machines using Android Studio
 
 ## Non-trivial Requirements
 
-# Scanning Barcodes
+### Scanning Barcodes
 We have to be able to use the phone's camera to scan barcodes and use that data to search for a product. Firebase has a machine learning kit with some startup code and a tutorial on how to get this running, we will be using this.
 
 ## Wireframes
