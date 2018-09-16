@@ -13,7 +13,7 @@ Our database structure is going to be dependent on how SEI structures their API.
 
 ## System Organization
 The user will log into the Android application and then there we will multiple activities they can use. One activity will allow them to scan a barcode and then decide if they want to send the retrieved information to the SEI API to pull back information regarding the product they just scanned. Another activity will allow the user to manually type a serial number into a search box to retrieve information related to that serial number against the SEI API. There will also be the idea of an audit list to see the history of items scanned.
-(https://i.imgur.com/Wu5ocP3.png)
+![Organization Chart](https://i.imgur.com/Wu5ocP3.png)
 
 ## Development 
 All of this project will be developed on our local machines using Android Studio. The only external API we have to use is the one provided by SEI to access information regarding their equipment. All code will be stored on SEI's bitbucket server and managed using our choice of git user interface.
