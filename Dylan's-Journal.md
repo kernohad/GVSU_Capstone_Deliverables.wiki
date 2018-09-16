@@ -18,6 +18,9 @@ Got VPN and Bitbucket setup. Cloned the repo and made a test commit and pull req
 ### 9/14/18 (1 Hour)
 Mapped SEI Sprints to Course sprints and added them to feasibility study.
 
-Total Hours: 5
+### 9/15/18 (1 Hour)
+Got Android studio all set up and added to the feasibility study. 
+
+Total Hours: 6
 ---
 
