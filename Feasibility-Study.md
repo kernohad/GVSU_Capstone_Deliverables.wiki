@@ -25,6 +25,7 @@ We have to be able to use the phone's camera to scan barcodes and use that data 
 
 ## Wireframes
 Some examples of how the app will work with a REST API and barcode scanning are shown below. The first image shows the occurrences of a string on Wikipedia using their API. The second image shows the successful use of Firebase's barcode scanning API.
+
 ![Wikipedia API](https://i.imgur.com/2nu3B0R.jpg)
 ![Firebase barcode scanning API](https://i.imgur.com/Njm3V84.jpg)
 
