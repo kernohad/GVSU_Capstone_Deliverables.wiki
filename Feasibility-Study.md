@@ -25,8 +25,8 @@ We have to be able to use the phone's camera to scan barcodes and use that data 
 
 ## Wireframes
 Some examples of how the app will work with a REST API and barcode scanning are shown below. The first image shows the occurrences of a string on Wikipedia using their API. The second image shows the successful use of Firebase's barcode scanning API.
-![Wikipedia API](https://i.imgur.com/5EKuRw6.jpg)
-![Firebase barcode scanning API](https://i.imgur.com/w8IskaM.jpg)
+![Wikipedia API](https://i.imgur.com/2nu3B0R.jpg)
+![Firebase barcode scanning API](https://i.imgur.com/Njm3V84.jpg)
 
 ## Division of Labor
 Our project is being managed by SEI using Jira. There, they have created many issues in week long sprints. These short sprints mean only three or four issues are getting pulled into each one. This makes division of work easy. Given the issues for a sprint, we will evenly divide them into one issue per person based on the developers strengths and the issue requirements. As we finish an issue, we will take another one from the To-Do column in Jira. This will keep an even division of labor as one developer might finish two simple issues, and another only finish one harder issue. The ultimate goal is that everyone is working throughout the entire sprint. Pair programming if the lack of issues makes it necessary.
