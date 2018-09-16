@@ -52,7 +52,7 @@ SEI has decided to run 1 week sprints for this shorter term project to maximize 
 |                | Research - Login Session                |
 |                | Login Credentials                       |
 |                | Display Login Errors                    |
-| Sprint 2       | Design Landing Page                     |
+| Sprint 3       | Design Landing Page                     |
 |                | Create/Find Icons for each function     |
 |                | Route buttons to navigate to each page  |
 
