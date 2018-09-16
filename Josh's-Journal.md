@@ -1,7 +1,7 @@
 # Josh's Work Log
 
-### 09/16/2018 (3 hours)
-Retroactively adding the time I spent on making an experiment app for the feasibility study [here](https://github.com/Matrix159/ServiceExpressAppExperiment). 
+### 09/16/2018 (4 hours)
+Retroactively adding the time I spent on making an experiment app for the feasibility study [here](https://github.com/Matrix159/ServiceExpressAppExperiment). Also added the images to the presentation slides and feasibility study for the experimental app.
 
 ### 09/14/2018 (0.25 hours)
 Spent some time updating the feasibility study document.
