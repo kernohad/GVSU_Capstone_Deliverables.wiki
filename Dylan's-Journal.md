@@ -24,6 +24,9 @@ Got Android studio all set up and added to the feasibility study.
 ### 9/16/18 (0.25 Hour)
 Edited feasibility study and research into Espresso framework.
 
-Total Hours: 6.25
+### 9/20/18 (1 Hour)
+Sprint 1 review and Sprint 2 Planning meeting with SEI.
+
+Total Hours: 7.25
 ---
 
