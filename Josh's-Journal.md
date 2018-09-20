@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 09/18/2018 (0.5 hours)
+Updated Android dependencies and created pull request.
+
 ### 09/16/2018 (4 hours)
 Retroactively adding the time I spent on making an experiment app for the feasibility study [here](https://github.com/Matrix159/ServiceExpressAppExperiment). Also added the images to the presentation slides and feasibility study for the experimental app.
 
@@ -18,4 +21,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 5.75
+## Total Hours: 6.25
