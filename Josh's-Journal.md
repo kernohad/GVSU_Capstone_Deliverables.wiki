@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 09/21/2018 (3 hours)
+Worked on the Login Credentials task to set up logging into the API.
+
 ### 09/18/2018 (0.5 hours)
 Updated Android dependencies and created pull request.
 
