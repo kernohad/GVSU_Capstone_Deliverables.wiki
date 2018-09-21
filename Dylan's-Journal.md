@@ -27,6 +27,9 @@ Edited feasibility study and research into Espresso framework.
 ### 9/20/18 (1 Hour)
 Sprint 1 review and Sprint 2 Planning meeting with SEI.
 
-Total Hours: 7.25
+### 9/20/18 (1 Hour)
+Researched android studio page design and began working on SEI app login page design.
+
+Total Hours: 8.25
 ---
 
