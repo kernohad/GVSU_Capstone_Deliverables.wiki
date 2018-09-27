@@ -33,9 +33,12 @@ Researched android studio page design and began working on SEI app login page de
 ### 9/22/18 (2.5 Hours)
 Created login screen.
 
-### 9/24/18 (0.25 Hour)
+### 9/24/18 (0.25 HourS)
 Final touches to Login Screen, and did a peer review. 
 
-Total Hours: 11
+### 9/27/18 (0.5 Hours)
+Sprint review and planning with SEI.
+
+Total Hours: 11.5
 ---
 
