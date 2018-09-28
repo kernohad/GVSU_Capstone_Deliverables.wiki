@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 09/28/2018 (0.5 hours)
+Sprint review and planning with SEI.
+
 ### 09/23/2018 (3 hours)
 Finished login credentials and made the pull request into master-dev.
 
@@ -27,4 +30,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 9.25
+## Total Hours: 9.75
