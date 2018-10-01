@@ -21,7 +21,7 @@ Added error messages to the app if the login credentials are incorrect.
 ### 9/28/2018 (0.5 hours)
 Weekly meeting with SEI to demo sprint 2 and discuss sprint 3.
 
-## 10/1/2018 (0.5 hours)
+### 10/1/2018 (0.5 hours)
 Began work on sprint 3; looked around at custom icons for our app, jotted down ideas to start creating some so as to not worry about licensing.
 
 #  Total Hours: (6.25 hours)
