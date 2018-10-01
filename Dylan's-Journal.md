@@ -39,6 +39,9 @@ Final touches to Login Screen, and did a peer review.
 ### 9/27/18 (0.5 Hours)
 Sprint review and planning with SEI.
 
-Total Hours: 11.5
+### 9/28/18 (1 Hour)
+Looked into the Camera2 API as an alternative to using an intent to the camera app. After this time, I decided camera2 will not work with the current timeline. 
+
+Total Hours: 12.5
 ---
 
