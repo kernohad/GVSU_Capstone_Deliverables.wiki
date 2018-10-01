@@ -42,6 +42,9 @@ Sprint review and planning with SEI.
 ### 9/28/18 (1 Hour)
 Looked into the Camera2 API as an alternative to using an intent to the camera app. After this time, I decided camera2 will not work with the current timeline. 
 
-Total Hours: 12.5
+### 9/30/18 (1 Hour)
+Started working on the main page. Got the general layout made.
+
+Total Hours: 13.5
 ---
 
