@@ -45,6 +45,9 @@ Looked into the Camera2 API as an alternative to using an intent to the camera a
 ### 9/30/18 (1 Hour)
 Started working on the main page. Got the general layout made.
 
-Total Hours: 13.5
+## 10/2/18 (3 Hours)
+Created the intent to the camera app. Implemented firebase with the project. Can now take a picture of a bar code and show the bar code number in the app. 
+
+Total Hours: 16.5
 ---
 
