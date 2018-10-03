@@ -24,4 +24,10 @@ Weekly meeting with SEI to demo sprint 2 and discuss sprint 3.
 ### 10/1/2018 (0.5 hours)
 Began work on sprint 3; looked around at custom icons for our app, jotted down ideas to start creating some so as to not worry about licensing.
 
-#  Total Hours: (6.25 hours)
+### 10/2/2018 (2.0 hours)
+Added custom images to the app through android's material design. Started work on the bottom navigation bar by creating it and getting transitions between screens.
+
+### 10/3/2018 (0.5 hours)
+Tweaked the images for the bottom navigation bar and restyled it so it looked more SEI. Continued to work on routing the buttons to other screens.
+
+#  Total Hours: (8.75 hours)
