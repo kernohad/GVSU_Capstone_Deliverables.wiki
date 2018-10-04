@@ -48,9 +48,12 @@ Started working on the main page. Got the general layout made.
 ### 10/2/18 (3 Hours)
 Created the intent to the camera app. Implemented firebase with the project. Can now take a picture of a bar code and show the bar code number in the app. 
 
-### 10/4/18 (4 Hours)
+### 10/3/18 (4 Hours)
 Handled some merge conflicts bringing in the nav menu. Refactored my camera intent to work inside a fragment. Wrote the gallery intent and can now detect a bar code from a gallery image.
 
-Total Hours: 20.5
+### 10/4/18 (2 Hours)
+Addressed peer review comments, and merge conflicts merging into the master-dev branch. Also had sprint review and planning with SEI. Then spent a bit of time making minor layout adjustments to the main scanner screen. 
+
+Total Hours: 22.5
 ---
 
