@@ -23,7 +23,10 @@ Comment on any significant problems with technical progress or group management.
 ## Projected Progress
  
 What changes to the backlog or team assignments need to be made (if any) to for the next sprint?
-Update of burn down chart: Update your burndown chart according to the progress made and new effort estimates that you can make after the most recent experiences. 
+
+## Update of burn down chart
+
+Update your burndown chart according to the progress made and new effort estimates that you can make after the most recent experiences. 
 
 ## Conclusion
 
