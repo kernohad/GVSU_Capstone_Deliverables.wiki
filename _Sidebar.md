@@ -5,6 +5,7 @@
 * [Prospectus](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Prospectus)
 * [Feasibility Study](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Feasibility-Study)
 * [Sprint 1 Report](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Sprint-1-Report)
+* [Sprint 1 Presentation](https://docs.google.com/presentation/d/1xseOj_cooQgBJeswWSJAIR6vA_VmDQVEgG2Kcp0G1Ks/edit?usp=sharing)
 
 **Journals**
 * [Cameron's Journal](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Cameron's-Journal)
