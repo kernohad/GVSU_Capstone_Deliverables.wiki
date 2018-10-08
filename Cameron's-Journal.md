@@ -33,4 +33,4 @@ Tweaked the images for the bottom navigation bar and restyled it so it looked mo
 ### 10/4/2018 (0.5 hours)
 Sprint review meeting with SEI, planning next week's sprint.
 
-#  Total Hours: (8.75 hours)
+#  Total Hours: (9.25 hours)
