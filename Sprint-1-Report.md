@@ -1,8 +1,16 @@
 ## Sprint 1 Report (Prepared by: Josh, Cameron, Dylan)
 
 ## Intended Progress
-
-Describe the features/components you planned to complete by the end of this sprint (the sprint backlog). 
+The features and components we planned to complete by the end of this sprint are listed below:
+* Ensure everyone can access SEI tools and API
+* Ability to login to SEI API
+* Create/Design Login Page
+* Ability to stay logged in with session stored via cookie
+* Display login errors
+* Create/Design Settings Screen
+* Route Menu Navigation buttons to other screens
+* Create/Find Icons for each function/navigation
+* Create/Design Home Page (Scanner Screen)
 
 ## Progress Reflection
 
