@@ -22,7 +22,7 @@ Comment on any significant problems with technical progress or group management.
 
 ## Projected Progress
  
-What changes to the backlog or team assignments need to be made (if any) to for the next sprint?
+We don't see any needed backlog changes for the next three SEI sprints as there is a variety of smaller tasks each of us can take on and our estimates have been relatively okay because each sprint has been completed on time so far.
 
 ## Update of burn down chart
 
