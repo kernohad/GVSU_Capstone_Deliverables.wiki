@@ -28,6 +28,10 @@ What changes to the backlog or team assignments need to be made (if any) to for 
 
 ### SEI Sprint 1 Burndown Chart
 ![SEI Sprint 1 Burndown Chart](https://i.imgur.com/mNEoCp5.png)
+
+### SEI Sprint 2 Burndown Chart
+![SEI Sprint 2 Burndown Chart](https://i.imgur.com/w6iarfu.png)
+
 Update your burndown chart according to the progress made and new effort estimates that you can make after the most recent experiences. 
 
 ## Conclusion
