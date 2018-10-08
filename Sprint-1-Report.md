@@ -34,7 +34,7 @@ What changes to the backlog or team assignments need to be made (if any) to for 
 ### SEI Sprint 3 Burndown Chart
 ![SEI Sprint 3 Burndown Chart](https://i.imgur.com/sR9r9Hn.png)
 
-Update your burndown chart according to the progress made and new effort estimates that you can make after the most recent experiences. 
+New efforts that we can make for estimating stories would most likely be to estimate UI design stories to be higher in points than API related stories as the UI stories have been taking us longer and only get finished towards the end of the sprints.
 
 ## Conclusion
 
