@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 10/7/2018 (1 hour)
+Working on sprint 1 report and presentation.
+
 ### 10/4/2018 (3 hours)
 Finishing touches to sprint stories and had sprint review and planning with SEI.
 
@@ -36,4 +39,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 16.75
+## Total Hours: 17.75
