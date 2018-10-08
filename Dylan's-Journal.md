@@ -54,6 +54,9 @@ Handled some merge conflicts bringing in the nav menu. Refactored my camera inte
 ### 10/4/18 (2 Hours)
 Addressed peer review comments, and merge conflicts merging into the master-dev branch. Also had sprint review and planning with SEI. Then spent a bit of time making minor layout adjustments to the main scanner screen. 
 
-Total Hours: 22.5
+### 10/7/18 (1 Hour)
+Worked on sprint report and presentation. 
+
+Total Hours: 23.5
 ---
 
