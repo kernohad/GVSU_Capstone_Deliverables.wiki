@@ -30,4 +30,7 @@ Added custom images to the app through android's material design. Started work o
 ### 10/3/2018 (0.5 hours)
 Tweaked the images for the bottom navigation bar and restyled it so it looked more SEI. Continued to work on routing the buttons to other screens.
 
+### 10/4/2018 (0.5 hours)
+Sprint review meeting with SEI, planning next week's sprint.
+
 #  Total Hours: (8.75 hours)
