@@ -18,7 +18,7 @@ Reflect on the progress of the team to date. Where are things going particularly
 
 ## Problems Encountered
 
-Comment on any significant problems with technical progress or group management. Have there been any substantial changes made to effort estimation and why?
+The only major problems that we have encountered as a team are story dependency issues. A couple sprints in a row we have had at least one story in each sprint where other stories need that one story to be finished in order for the other stories to be worked on. This is something that is hard to avoid with a new application with little files to work with, but it is definitely manageable if we make sure the dependency stories are pointed high enough to account for the time impact they will cause to the other stories.
 
 ## Projected Progress
  
