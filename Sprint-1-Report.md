@@ -16,8 +16,6 @@ The features and components we planned to complete by the end of this sprint are
 
 So far, everything has gone extremely smooth. We have finished all three SEI sprints right on time with 100% completion and have been able to demo all sprint requirements during our sprint review meetings. Our team has had great communication within our internal team, as well as with the clients throughout every sprint. We have not experienced any big problems, just a few story dependency issues, or conflicting internal schedules to work on an issue together. All in all, we are very pleased with our progress thus far, and as it appears from our sprint review meetings, so is our client. 
 
-A few screen shots from the first three sprints:
-
 
 ## Problems Encountered
 
@@ -41,4 +39,4 @@ New efforts that we can make for estimating stories would most likely be to esti
 
 ## Conclusion
 
- Brief overview of the status of the group and project overall. 
+Overall, we are very happy with these first few sprints. Moving forward, we will continue to have great communication between ourselves and SEI. We will also do our best and minimize story dependencies by talking to SEI, or creatively distributing work if necessary. Finally, we will be strive to continually reach our sprint goals and provide SEI with working demos each week during sprint review. 
