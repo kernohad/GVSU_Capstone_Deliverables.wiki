@@ -39,4 +39,7 @@ Made presentation for sprint #1
 ### 10/8/2018 (0.5 hours)
 Started work on creating the knowledge base screen, doing research on how I would accomplish fragments in fragments.
 
-#  Total Hours: (10.25 hours)
+### 10/9/2018 (2.0 hours)
+Established connection between ScannerFragment and KnowledgeFragment by using the parent as a controller. Started design on the KnowledgeFragment and got the horizontal button bar filled out, no functionality as of yet.
+
+#  Total Hours: (12.75 hours)
