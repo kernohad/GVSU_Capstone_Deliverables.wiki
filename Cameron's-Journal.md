@@ -33,7 +33,10 @@ Tweaked the images for the bottom navigation bar and restyled it so it looked mo
 ### 10/4/2018 (0.5 hours)
 Sprint review meeting with SEI, planning next week's sprint.
 
-### 10/8/2018 (1.0 hour)
+### 10/7/2018 (1.0 hour)
 Made presentation for sprint #1
+
+### 10/8/2018 (0.5 hours)
+Started work on creating the knowledge base screen, doing research on how I would accomplish fragments in fragments.
 
 #  Total Hours: (10.25 hours)
