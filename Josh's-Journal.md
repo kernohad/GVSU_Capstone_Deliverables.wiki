@@ -1,6 +1,6 @@
 # Josh's Work Log
 
-### 10/10/2018 (4 hours)
+### 10/9/2018 (4 hours)
 Worked on designing the history screen and started implemented the API call for the knowledge base screen.
 
 ### 10/7/2018 (1 hour)
