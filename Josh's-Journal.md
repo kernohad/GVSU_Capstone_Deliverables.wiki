@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 10/10/2018 (4 hours)
+Worked on designing the history screen and started implemented the API call for the knowledge base screen.
+
 ### 10/7/2018 (1 hour)
 Working on sprint 1 report and presentation.
 
@@ -39,4 +42,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 17.75
+## Total Hours: 21.75
