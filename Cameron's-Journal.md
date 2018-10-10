@@ -45,4 +45,7 @@ Established connection between ScannerFragment and KnowledgeFragment by using th
 ### 10/9/2018 (5.5 hours)
 Finished functionality of the Knowledge base screen. Created the horizontal view and styled it, created children fragments to reference the other landing points of the horizontal button bar, filled out the information screen, supplied dummy data in the other four screens
 
-#  Total Hours: (18.25 hours)
+### 10/10/2018 (2 hours)
+Refactored the Knowledge screen to work with a ViewPager and TabLayout instead of a horizontal button view.
+
+#  Total Hours: (20.25 hours)
