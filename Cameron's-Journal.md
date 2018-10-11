@@ -48,4 +48,7 @@ Finished functionality of the Knowledge base screen. Created the horizontal view
 ### 10/10/2018 (2 hours)
 Refactored the Knowledge screen to work with a ViewPager and TabLayout instead of a horizontal button view.
 
+### 10/11/2018 (1 hours)
+Cleaned up Knowledge screen, added support for a digital back button and a click listener for when the back button is pressed
+
 #  Total Hours: (20.25 hours)
