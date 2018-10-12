@@ -57,6 +57,9 @@ Addressed peer review comments, and merge conflicts merging into the master-dev 
 ### 10/7/18 (1 Hour)
 Worked on sprint report and presentation. 
 
-Total Hours: 23.5
+### 10/10/18 (4 Hours)
+Created Audits screen. 
+
+Total Hours: 27.5
 ---
 
