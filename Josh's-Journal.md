@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 10/11/2018 (1 hour)
+Meeting with SEI for review/planning and looked into bugs in the app.
+
 ### 10/10/2018 (4 hours)
 Finished connecting the API to the knowledge base screen and fixed a lot of major/minor bugs.
 
@@ -45,4 +48,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 25.75
+## Total Hours: 26.75
