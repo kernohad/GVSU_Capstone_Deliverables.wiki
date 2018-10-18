@@ -69,7 +69,9 @@ Finished Service ticket detail screen with linear layout structure. Was dealing 
 ### 10/17/18 (3 Hours)
 Fixed issue and converted Service ticket screen to use constraint layout. Peer reviewed the other tickets. Then created the Support ticket detail page based off my service ticket page. 
 
+### 10/18/18 (1 Hour)
+Resolved merged conflicts with my branches and master-dev. Tested app. Sprint review/planning with SEI. Short internal meeting after. 
 
-Total Hours: 35.5
+Total Hours: 36.5
 ---
 
