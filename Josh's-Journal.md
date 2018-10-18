@@ -1,5 +1,11 @@
 # Josh's Work Log
 
+### 10/17/2018 (0.5 hours)
+Looked over peers' pull requests.
+
+### 10/14/2018 (3 hours)
+Implemented retrieve and display of equipment information. Implemented retrieve and display of last 10 scans for history screen.
+
 ### 10/11/2018 (1 hour)
 Meeting with SEI for review/planning and looked into bugs in the app.
 
@@ -48,4 +54,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 26.75
+## Total Hours: 30.25
