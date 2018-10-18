@@ -60,6 +60,16 @@ Worked on sprint report and presentation.
 ### 10/10/18 (4 Hours)
 Created Audits screen. 
 
-Total Hours: 27.5
+### 10/15/18 (1 Hour)
+Started creating the service ticket detail layout.
+
+### 10/16/18 (4 Hours)
+Finished Service ticket detail screen with linear layout structure. Was dealing with a strange issue trying to convert to constraint layout.
+
+### 10/17/18 (3 Hours)
+Fixed issue and converted Service ticket screen to use constraint layout. Peer reviewed the other tickets. Then created the Support ticket detail page based off my service ticket page. 
+
+
+Total Hours: 35.5
 ---
 
