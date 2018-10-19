@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 10/18/2018 (0.5 hours)
+Met with SEI for sprint review and planning.
+
 ### 10/17/2018 (0.5 hours)
 Looked over peers' pull requests.
 
@@ -54,4 +57,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 30.25
+## Total Hours: 30.75
