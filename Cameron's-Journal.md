@@ -48,7 +48,16 @@ Finished functionality of the Knowledge base screen. Created the horizontal view
 ### 10/10/2018 (2 hours)
 Refactored the Knowledge screen to work with a ViewPager and TabLayout instead of a horizontal button view.
 
-### 10/11/2018 (1 hours)
-Cleaned up Knowledge screen, added support for a digital back button and a click listener for when the back button is pressed
+### 10/11/2018 (1.5 hours)
+Cleaned up Knowledge screen, added support for a digital back button and a click listener for when the back button is pressed. Had weekly sprint meeting with SEI
 
-#  Total Hours: (20.25 hours)
+### 10/16/2018 (1 hour)
+Started parsing JSON objects from SEI's API with data classes. Had to learn how to parse with data classes and got one fragment (out of two) mostly done.
+
+### 10/17/2018 (2.5 hours)
+Touched up displaying some of the information in the knowledge fragments, and placed them into the proper screens. Got stuck parsing a JSON array within the JSON object
+
+### 10/18/2018 (1.5 hours)
+Finished up the JSON parsing of the final screen, had weekly sprint meeting with SEI.
+
+#  Total Hours: (25.75 hours)
