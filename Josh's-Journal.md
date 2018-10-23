@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 10/22/2018 (2 hours)
+Created the job aids screen and populated info and just need to touch up a few things with it.
+
 ### 10/18/2018 (0.5 hours)
 Met with SEI for sprint review and planning.
 
@@ -57,4 +60,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 30.75
+## Total Hours: 32.75
