@@ -72,6 +72,9 @@ Fixed issue and converted Service ticket screen to use constraint layout. Peer r
 ### 10/18/18 (1 Hour)
 Resolved merged conflicts with my branches and master-dev. Tested app. Sprint review/planning with SEI. Short internal meeting after. 
 
-Total Hours: 36.5
+### 10/22/18 (2 Hours)
+Removed the temp menu item to access Service Ticket Detail screen. Implemented feature to now access this page from the KBS history subview when clicking the 'Ticket #' field. Started making the API call to get the info and populate the detail screen. 
+
+Total Hours: 38.5
 ---
 
