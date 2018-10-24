@@ -75,6 +75,9 @@ Resolved merged conflicts with my branches and master-dev. Tested app. Sprint re
 ### 10/22/18 (2 Hours)
 Removed the temp menu item to access Service Ticket Detail screen. Implemented feature to now access this page from the KBS history subview when clicking the 'Ticket #' field. Started making the API call to get the info and populate the detail screen. 
 
-Total Hours: 38.5
+### 10/23/18 (2.5 Hours)
+Finished getting the service details from the endpoint and populating the screen. Peer reviewed a few tickets. And made some changes to my ticket after it got peer reviewed. 
+
+Total Hours: 41
 ---
 
