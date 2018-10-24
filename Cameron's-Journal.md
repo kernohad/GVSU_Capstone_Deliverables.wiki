@@ -60,4 +60,10 @@ Touched up displaying some of the information in the knowledge fragments, and pl
 ### 10/18/2018 (1.5 hours)
 Finished up the JSON parsing of the final screen, had weekly sprint meeting with SEI.
 
-#  Total Hours: (25.75 hours)
+### 10/22/2018 (0.5 hours)
+Started working on displaying information for the service docs screen.
+
+### 10/23/2018 (1.5 hours)
+Finished up service docs screen. Created a recycler view to properly display the data from a JSON object.
+
+#  Total Hours: (27.75 hours)
