@@ -78,6 +78,9 @@ Removed the temp menu item to access Service Ticket Detail screen. Implemented f
 ### 10/23/18 (2.5 Hours)
 Finished getting the service details from the endpoint and populating the screen. Peer reviewed a few tickets. And made some changes to my ticket after it got peer reviewed. 
 
-Total Hours: 41
+### 10/24/18 (2 Hours)
+Retrieved the support details from the API and populated the support ticket screen fields. Also peer reviewed. 
+
+Total Hours: 43
 ---
 
