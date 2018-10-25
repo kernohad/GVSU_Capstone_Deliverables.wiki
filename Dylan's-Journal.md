@@ -81,6 +81,9 @@ Finished getting the service details from the endpoint and populating the screen
 ### 10/24/18 (2 Hours)
 Retrieved the support details from the API and populated the support ticket screen fields. Also peer reviewed. 
 
-Total Hours: 43
+### 10/25/18 (1.5 Hours)
+Fixed merge conflicts and got my issues into master-dev. Then sprint review/planning with SEI.
+
+Total Hours: 44.5
 ---
 
