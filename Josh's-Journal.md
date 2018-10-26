@@ -1,7 +1,7 @@
 # Josh's Work Log
 
-### 10/25/2018 (1 hour)
-Met with SEI for sprint review and planning.
+### 10/25/2018 (2 hour)
+Met with SEI for sprint review and planning and started working on the locking functionality in the application.
 
 ### 10/23/2018 (1 hour)
 Finished up the job aids screen and made the links downloadable.
@@ -66,4 +66,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 34.75
+## Total Hours: 35.75
