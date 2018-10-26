@@ -1,6 +1,6 @@
 # Josh's Work Log
 
-### 10/25/2018 (2 hour)
+### 10/25/2018 (2 hours)
 Met with SEI for sprint review and planning and started working on the locking functionality in the application.
 
 ### 10/23/2018 (1 hour)
