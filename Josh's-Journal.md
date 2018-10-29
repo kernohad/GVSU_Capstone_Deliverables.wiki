@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 10/29/2018 (3 hours)
+Changed locking functionality to be a session expire time instead as locking functionality is not feasible given the sprint time constraints.
+
 ### 10/25/2018 (2 hours)
 Met with SEI for sprint review and planning and started working on the locking functionality in the application.
 
@@ -66,4 +69,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 35.75
+## Total Hours: 38.75
