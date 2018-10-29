@@ -69,4 +69,7 @@ Finished up service docs screen. Created a recycler view to properly display the
 ### 10/24/2018 (1.5 hours)
 Finished up the active audits displaying of information. Started/finished work on the complete audits section of the audits screen. Fixed merge conflicts in the service docs branch.
 
-#  Total Hours: (30.75 hours)
+### 10/25/2018 (0.5 hours)
+Weekly sprint review meeting with SEI.
+
+#  Total Hours: (31.25 hours)
