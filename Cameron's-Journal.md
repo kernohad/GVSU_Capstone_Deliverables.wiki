@@ -72,4 +72,7 @@ Finished up the active audits displaying of information. Started/finished work o
 ### 10/25/2018 (0.5 hours)
 Weekly sprint review meeting with SEI.
 
-#  Total Hours: (31.25 hours)
+### 10/30/2018 (2.0 hours)
+Worked on gettings some settings functional, the app now has the option to make it beep/vibrate when there is a successful scan.
+
+#  Total Hours: (33.25 hours)
