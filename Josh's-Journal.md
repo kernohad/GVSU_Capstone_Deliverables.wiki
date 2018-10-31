@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 10/30/2018 (2 hours)
+Finished implementing the session expire time and allowed users to choose their time units as well.
+
 ### 10/29/2018 (3 hours)
 Changed locking functionality to be a session expire time instead as locking functionality is not feasible given the sprint time constraints.
 
@@ -69,4 +72,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 38.75
+## Total Hours: 40.75
