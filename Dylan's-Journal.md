@@ -87,6 +87,12 @@ Fixed merge conflicts and got my issues into master-dev. Then sprint review/plan
 ### 10/26/18 (3 Hours)
 Spent some time experimenting how to make a elegant collapse-able card view. It was taking too long so stashed the idea for now and just created a simpler Audit Detail Screen. Almost done, just a few minor things and a final once over.
 
-Total Hours: 47.5
+### 10/30/18 (1.5 Hours)
+Made the call to the SEI backend and populated the Audit Detail screen with info from the API. 
+
+### 11/1/18 (0.5 Hours)
+Sprint review/planning with SEI.
+
+Total Hours: 49.5
 ---
 
