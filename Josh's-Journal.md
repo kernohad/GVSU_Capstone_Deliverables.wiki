@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 10/31/2018 (3 hours)
+Implemented the equipment submission functionality and discussed with Jesus about plans for presenting to stakeholders and bugs that need to be fixed.
+
 ### 10/30/2018 (2 hours)
 Finished implementing the session expire time and allowed users to choose their time units as well.
 
@@ -72,4 +75,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 40.75
+## Total Hours: 43.75
