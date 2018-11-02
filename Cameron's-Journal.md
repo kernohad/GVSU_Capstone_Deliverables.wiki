@@ -75,4 +75,10 @@ Weekly sprint review meeting with SEI.
 ### 10/30/2018 (2.0 hours)
 Worked on gettings some settings functional, the app now has the option to make it beep/vibrate when there is a successful scan.
 
-#  Total Hours: (33.25 hours)
+### 10/31/2018 (1.0 hours)
+Tweaked the beep functionality a bit, making the beep less horrible on the ears. Reviewed code.
+
+### 11/1/2018 (0.5 hours)
+Weekly sprint meeting with SEI.
+
+#  Total Hours: (34.75 hours)
