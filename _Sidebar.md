@@ -7,6 +7,7 @@
 * [Sprint 1 Report](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Sprint-1-Report)
 * [Sprint 1 Presentation](https://docs.google.com/presentation/d/1xseOj_cooQgBJeswWSJAIR6vA_VmDQVEgG2Kcp0G1Ks/edit?
 usp=sharing)
+
 * [Sprint 2 Report]()
 * [Sprint 2 Presentation]()
 
