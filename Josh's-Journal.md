@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 11/1/2018 (0.5 hours)
+Met with SEI for sprint review and planning poker.
+
 ### 10/31/2018 (3 hours)
 Implemented the equipment submission functionality and discussed with Jesus about plans for presenting to stakeholders and bugs that need to be fixed.
 
@@ -75,4 +78,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 43.75
+## Total Hours: 44.25
