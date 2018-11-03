@@ -93,6 +93,9 @@ Made the call to the SEI backend and populated the Audit Detail screen with info
 ### 11/1/18 (0.5 Hours)
 Sprint review/planning with SEI.
 
-Total Hours: 49.5
+### 11/2/2018 (1.5 Hours)
+Fixed the ticket history page bug. We were only displaying the first element of the history list. I made it now display the entire list and still preserve the clickable ticket ID per item.
+
+Total Hours: 51
 ---
 
