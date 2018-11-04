@@ -9,7 +9,7 @@ The features and components we planned to complete by the end of this sprint are
 * Create/Design Service Ticket detail screen
 * Create/Design Audit detail screen
 * Retrieve/Display last 10 scans
-..* Retrieve/Display equipment information
+* Retrieve/Display equipment information
 * Retrieve/Display notes information
 * Retrieve/Display ticket history information
 * Retrieve/Display ticket detail (support ticket screen)
