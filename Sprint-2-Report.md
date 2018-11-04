@@ -8,18 +8,17 @@ The features and components we planned to complete by the end of this sprint are
 * Create/Design Support Ticket detail screen
 * Create/Design Service Ticket detail screen
 * Create/Design Audit detail screen
-* Retrieve/Display
- * Retrieve/Display last 10 scans
- * Retrieve/Display equipment information
- * Retrieve/Display notes information
- * Retrieve/Display ticket history information
- * Retrieve/Display ticket detail (support ticket screen)
- * Retrieve/Display ticket detail (service ticket screen)
- * Retrieve/Display job aids
- * Retrieve/Display service documents
- * Retrieve/Display active audits
- * Retrieve/Display recently closed audits
- * Retrieve/Display audit detail
+* Retrieve/Display last 10 scans
+..* Retrieve/Display equipment information
+* Retrieve/Display notes information
+* Retrieve/Display ticket history information
+* Retrieve/Display ticket detail (support ticket screen)
+* Retrieve/Display ticket detail (service ticket screen)
+* Retrieve/Display job aids
+* Retrieve/Display service documents
+* Retrieve/Display active audits
+* Retrieve/Display recently closed audits
+* Retrieve/Display audit detail
 * Add settings functionality
 * Store site audits
 * Ability to download job aids and service documents
