@@ -24,15 +24,15 @@ The features and components we planned to complete by the end of this sprint are
 * Ability to download job aids and service documents
 
 ## Progress Reflection
-
+Overall, sprint #2 also went very smoothly. Despite the increased workload from the stories in this sprint and classes picking up we still managed to stay on schedule and complete every sprint in time. Our communication has helped tremendously this sprint because several times certain issues were dependent on others being finished. Because of this our biggest problem remains in dependency issues and cause several small sprints to be finished close to the sprint deadline. We have all the functionality of the app finished thus far, and we as developers and our clients are pleased with the work so far.
 
 
 ## Problems Encountered
-
+Much like our last sprint, we had several instances where stories were dependent on other stories being finished. This was something we just had to work around and forced us to start some stories early in order to allow the other developers to start working as soon as possible.
 
 
 ## Projected Progress
- 
+The remaining time we plan to fix a few bugs that appeared in the last few weeks as well as revamp the appearance to the app to become more standard throughout the screens.
 
 
 ## Update of burndown chart
@@ -49,6 +49,7 @@ The features and components we planned to complete by the end of this sprint are
 ### SEI Sprint 7 Burndown Chart
 ![SEI Sprint 7 Burndown Chart](https://i.imgur.com/aWNQ4ft.png)
 
+Unfortunately, because of our story dependencies, it remained difficult to get perfect burndown charts. As we usually don't move stories to complete until Wednesday night / Thursday morning to give the other developers time to peer review it also made our burndown charts look like cliffs.
 
 ## Conclusion
 
