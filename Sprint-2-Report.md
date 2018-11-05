@@ -49,7 +49,7 @@ The remaining time we plan to fix a few bugs that appeared in the last few weeks
 ### SEI Sprint 7 Burndown Chart
 ![SEI Sprint 7 Burndown Chart](https://i.imgur.com/aWNQ4ft.png)
 
-### 2 Complete Burndown Chart
+### Complete Burndown Chart
 ![Complete Burndown Chart](https://i.imgur.com/i0eYVYX.png)
 
 Unfortunately, because of our story dependencies, it remained difficult to get perfect burndown charts. As we usually don't move stories to complete until Wednesday night / Thursday morning to give the other developers time to peer review it also made our burndown charts look like cliffs.
