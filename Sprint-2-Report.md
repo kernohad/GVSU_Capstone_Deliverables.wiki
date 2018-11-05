@@ -52,4 +52,4 @@ The remaining time we plan to fix a few bugs that appeared in the last few weeks
 Unfortunately, because of our story dependencies, it remained difficult to get perfect burndown charts. As we usually don't move stories to complete until Wednesday night / Thursday morning to give the other developers time to peer review it also made our burndown charts look like cliffs.
 
 ## Conclusion
-
+Overall, besides the dependency issues with many of the sprints, we were always able to complete sprints in time for sprint reviews. Feedback from Service Express has been great and we have all of the core functionality that they wanted complete within the application. From this point it is just fixing bugs and adding any other minor enhancements they may request.
