@@ -81,4 +81,10 @@ Tweaked the beep functionality a bit, making the beep less horrible on the ears.
 ### 11/1/2018 (0.5 hours)
 Weekly sprint meeting with SEI.
 
-#  Total Hours: (34.75 hours)
+### 11/2/2018 (0.5 hours)
+Began work on making a catch screen if no data is returned from an API call
+
+### 11/4/2018 (1.5 hours)
+Continued work on the no data screen, worked on sprint 2 report/presentation/burndown chart
+
+#  Total Hours: (36.75 hours)
