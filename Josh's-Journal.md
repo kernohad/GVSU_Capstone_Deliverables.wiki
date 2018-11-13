@@ -1,5 +1,11 @@
 # Josh's Work Log
 
+### 11/12/2018 (2 hours)
+Switched API URL to production and fixed some layout and nullable issues.
+
+### 11/11/2018 (1 hour)
+Fixed keyboard scroll issue.
+
 ### 11/8/2018 (3 hours)
 Performed last minute story commits to make sure application was demo-ready and met with SEI in person for sprint review and planning poker and demoed application to various executives.
 
@@ -90,4 +96,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 51.25
+## Total Hours: 54.25
