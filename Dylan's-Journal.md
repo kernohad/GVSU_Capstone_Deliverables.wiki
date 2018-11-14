@@ -105,6 +105,9 @@ Peer reviewed the other's tickets and changed the apps color theme. Documenting 
 ### 11/8/2018 (1 Hour)
 Sprint review and planning with SEI. 
 
-Total Hours: 54
+### 11/13/2018 (1 Hour)
+Fixed the Service and Support screen color theme bug. Also did some peer reviews. 
+
+Total Hours: 55
 ---
 
