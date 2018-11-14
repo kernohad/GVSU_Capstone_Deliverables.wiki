@@ -87,4 +87,16 @@ Began work on making a catch screen if no data is returned from an API call.
 ### 11/4/2018 (1.5 hours)
 Continued work on the no data screen, worked on sprint 2 report/presentation/burndown chart.
 
-#  Total Hours: (36.75 hours)
+### 11/6/2018 (1.0 hours)
+Started work on changing recycler view item color based on a value returned from the API.
+
+### 11/7/2018 (1.0 hours)
+Found a solution to the changing recycler view item problem I was having. Peer-reviewed code, merged branches with merge conflicts.
+
+### 11/8/2018 (1.0 hours)
+Went to Service Express for our weekly meeting in person.
+
+### 11/13/2018 (0.5 hours)
+Starting writing the technical documentation for the app
+
+#  Total Hours: (40.25 hours)
