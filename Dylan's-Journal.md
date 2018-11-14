@@ -96,6 +96,15 @@ Sprint review/planning with SEI.
 ### 11/2/2018 (1.5 Hours)
 Fixed the ticket history page bug. We were only displaying the first element of the history list. I made it now display the entire list and still preserve the clickable ticket ID per item.
 
-Total Hours: 51
+### 11/4/2018 (0.5 Hours)
+Worked on sprint report.
+
+### 11/7/2018 (1.5 Hours)
+Peer reviewed the other's tickets and changed the apps color theme. Documenting the colors chosen and making actual changes to the app.
+
+### 11/8/2018 (1 Hour)
+Sprint review and planning with SEI. 
+
+Total Hours: 54
 ---
 
