@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 11/15/2018 (1 hour)
+Had final sprint review meeting with SEI and merged final master-dev branch into master.
+
 ### 11/12/2018 (2 hours)
 Switched API URL to production and fixed some layout and nullable issues.
 
@@ -96,4 +99,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 54.25
+## Total Hours: 55.25
