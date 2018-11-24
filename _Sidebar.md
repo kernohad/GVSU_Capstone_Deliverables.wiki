@@ -9,7 +9,7 @@
 * [Sprint 2 Report](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Sprint-2-Report)
 * [Sprint 2 Presentation](https://docs.google.com/presentation/d/1MdXJNRtvQDnvRll3N96wUXJltGjCE2YIEMUVYNo5I9k/edit?usp=sharing)
 * [Sprint 3 Report](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Sprint-3-Report)
-* [Sprint 3 Presentation](https://docs.google.com/presentation/d/1MdXJNRtvQDnvRll3N96wUXJltGjCE2YIEMUVYNo5I9k/edit?usp=sharing)
+* [Sprint 3 Presentation](https://docs.google.com/presentation/d/1mwWJjNE1TW9CLqiKzz8SZ2HSdroU0SNVCR0Fka7NWDw/edit#slide=id.p)
 
 **Journals**
 * [Cameron's Journal](https://github.com/kernohad/GVSU_Capstone_Deliverables/wiki/Cameron's-Journal)
