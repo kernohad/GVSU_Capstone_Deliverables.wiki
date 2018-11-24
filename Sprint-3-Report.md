@@ -30,10 +30,10 @@ Fill this out
 ## Update of burndown chart
 
 ### SEI Sprint 8 Burndown Chart
-![SEI Sprint 4 Burndown Chart](https://imgur.com/a/4liwgCs)
+![SEI Sprint 4 Burndown Chart](https://imgur.com/IGveIYz)
 
 ### SEI Sprint 9 Burndown Chart
-![SEI Sprint 5 Burndown Chart](https://i.imgur.com/ZVomnSF.png)
+![SEI Sprint 5 Burndown Chart](https://imgur.com/u4UiwsL)
 
 ### Complete Burndown Chart
 ![Complete Burndown Chart](https://i.imgur.com/i0eYVYX.png)
