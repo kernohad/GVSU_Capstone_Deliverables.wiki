@@ -24,7 +24,7 @@ TODO
 
 
 ## Projected Progress
-To finish out the semester, we will be working on the final report and presentation. The application is completely done and tested and documentation has been created. Therefore, there are no loose ends we will need to worry about tying up for the application. 
+To finish out the semester, we will be working on the final report and presentation. The application is completely done and tested and documentation has been created. Therefore, we do not anticipate any loose ends we will need to worry about tying up for the application. 
 
 
 ## Update of burndown chart
