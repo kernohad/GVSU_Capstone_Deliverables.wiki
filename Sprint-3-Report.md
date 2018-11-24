@@ -2,7 +2,18 @@
 
 ## Intended Progress
 The features and components we planned to complete by the end of this sprint are listed below:
-* 
+* Overlapping image - Bug
+* Adding Scrollbar to Knowledge base screen - Bug
+* Application color//Design Theme
+* API calls that may fail - Bug
+* Ticket History one result only - Bug
+* Add Color Alerts to Active Audits
+* Keyboard Scroll - Bug
+* Ticket Detail Screen Color - Bug
+* Switching to Production
+* Testing Application
+* Documentation
+* Summarizing the Application: Video
 
 ## Progress Reflection
 Fill this out
@@ -19,7 +30,7 @@ Fill this out
 ## Update of burndown chart
 
 ### SEI Sprint 8 Burndown Chart
-![SEI Sprint 4 Burndown Chart](https://i.imgur.com/XXodbi6.png)
+![SEI Sprint 4 Burndown Chart](https://imgur.com/a/4liwgCs)
 
 ### SEI Sprint 9 Burndown Chart
 ![SEI Sprint 5 Burndown Chart](https://i.imgur.com/ZVomnSF.png)
