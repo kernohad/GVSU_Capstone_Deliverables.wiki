@@ -111,6 +111,9 @@ Fixed the Service and Support screen color theme bug. Also did some peer reviews
 ### 11/14/2018 (1 Hour)
 Worked on technical documentation and demo video of the app for SEI.
 
-Total Hours: 56
+### 11/15/2018 (0.5 Hours)
+Final sprint review meeting with SEI
+
+Total Hours: 56.5
 ---
 
