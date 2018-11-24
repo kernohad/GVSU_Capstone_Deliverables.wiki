@@ -4,7 +4,7 @@
 The features and components we planned to complete by the end of this sprint are listed below:
 * Overlapping image - Bug
 * Adding Scrollbar to Knowledge base screen - Bug
-* Application color//Design Theme
+* Application color/Design Theme
 * API calls that may fail - Bug
 * Ticket History one result only - Bug
 * Add Color Alerts to Active Audits
