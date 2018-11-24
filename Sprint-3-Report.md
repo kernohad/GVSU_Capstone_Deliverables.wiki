@@ -16,15 +16,15 @@ The features and components we planned to complete by the end of this sprint are
 * Summarizing the Application: Video
 
 ## Progress Reflection
-Fill this out
+TODO
 
 
 ## Problems Encountered
-Fill this out
+TODO
 
 
 ## Projected Progress
-Fill this out
+TODO
 
 
 ## Update of burndown chart
@@ -36,9 +36,9 @@ Fill this out
 ![SEI Sprint 9 Burndown Chart](https://i.imgur.com/u4UiwsL.png)
 
 ### Complete Burndown Chart
-![Complete Burndown Chart](https://i.imgur.com/i0eYVYX.png)
+TODO
 
 
 ## Conclusion
-Fill this out
+TODO
 
