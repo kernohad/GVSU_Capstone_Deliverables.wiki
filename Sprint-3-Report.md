@@ -16,15 +16,13 @@ The features and components we planned to complete by the end of this sprint are
 * Summarizing the Application: Video
 
 ## Progress Reflection
-This final sprint went very well. The work load this sprint was significantly less because the application was functionally done, just had a few bugs. We were able to fix all the small bugs we created during the other sprints, as well as finish a few small, extra features. We also put together a technical documentation and a summary video of the entire application. The app has been tested and looks to be finished and bug free. 
-
+This final sprint went very well. The work load this sprint was significantly less because the application was functionally done, we just had a few bugs. We were able to fix all the small bugs we created during the other sprints, as well as finish a few small, extra features. We also put together a technical documentation and a summary video of the entire application. The app has been tested and looks to be finished and bug free. 
 
 ## Problems Encountered
-TODO
-
+Besides the smalls bugs we encountered there were no other problems that really halted our progress for completing the application.
 
 ## Projected Progress
-To finish out the semester, we will be working on the final report and presentation. The application is completely done and tested and documentation has been created. Therefore, we do not anticipate any loose ends we will need to worry about tying up for the application. 
+To finish out the semester, we will be working on the final report, poster, and presentation. The application is completely done and tested and documentation has been created. Therefore, we do not anticipate any loose ends we will need to worry about tying up for the application. 
 
 
 ## Update of burndown chart
@@ -40,5 +38,5 @@ TODO
 
 
 ## Conclusion
-TODO
+Overall, sprint 3 went smoothly and all of the stories were able to be wrapped and finished in time.
 
