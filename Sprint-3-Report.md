@@ -34,7 +34,7 @@ To finish out the semester, we will be working on the final report, poster, and 
 ![SEI Sprint 9 Burndown Chart](https://i.imgur.com/u4UiwsL.png)
 
 ### Complete Burndown Chart
-TODO
+![SEI Complete Sprint Burndown Chart](https://i.imgur.com/8Qkzxk8.png)
 
 
 ## Conclusion
