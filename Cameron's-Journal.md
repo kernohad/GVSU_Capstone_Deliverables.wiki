@@ -97,6 +97,15 @@ Found a solution to the changing recycler view item problem I was having. Peer-r
 Went to Service Express for our weekly meeting in person.
 
 ### 11/13/2018 (0.5 hours)
-Starting writing the technical documentation for the app
+Starting writing the technical documentation for the app.
 
-#  Total Hours: (40.25 hours)
+### 11/14/2018 (0.5 hours)
+Finished up work on the application's technical document.
+
+### 11/22/2018 (0.5 hours)
+Final weekly meeting with SEI, lots of tears.
+
+### 11/25/2018 (0.5 hours)
+Worked on the final sprint presentation, reviewed poster for final presentation day.
+
+#  Total Hours: (41.75 hours)
