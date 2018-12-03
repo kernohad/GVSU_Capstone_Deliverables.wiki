@@ -114,6 +114,12 @@ Worked on technical documentation and demo video of the app for SEI.
 ### 11/15/2018 (0.5 Hours)
 Final sprint review meeting with SEI
 
-Total Hours: 56.5
+### 11/23/2018 (0.5 Hours)
+Created blurred images of production app for report/presentation. Also started work on the last sprint report and presentation. 
+
+### 11/25/2018 (1 Hour)
+Worked on report/presentation and the poster. 
+
+Total Hours: 58
 ---
 
