@@ -1,5 +1,5 @@
 ### Abstract
-A 200-300 word statement highlighting the functionality and major components of your system.
+The Service Express Android application allows Service Express engineers to easily look up equipment information. It allows users to scan serial numbers from barcodes via images from the camera or gallery and then look up those serial numbers in the Service Express database. The database will return information to the application such as equipment information, tickets, services docs, and more.
 
 ### Introduction
 A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report.
