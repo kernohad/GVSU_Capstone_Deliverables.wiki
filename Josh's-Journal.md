@@ -1,5 +1,8 @@
 # Josh's Work Log
 
+### 12/10/2018 (1 hour)
+Worked on the final report and last deliverables.
+
 ### 11/26/2018 (1 hour)
 Worked on and finalized the poster summarizing the application.
 
@@ -105,4 +108,4 @@ Filled out more of the prospectus.
 ### 09/02/2018 (0.25 hours)
 Created the initial prospectus wiki page and added information relevant to myself as well as information for platform/tooling.
 
-## Total Hours: 56.75
+## Total Hours: 57.75
