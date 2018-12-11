@@ -29,6 +29,7 @@ TODO: info here
 TODO: Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
 
 **1.01.** Accept full responsibility for their own work.
+
 How does this look?
 
 **3.11.** Ensure adequate documentation, including significant problems discovered and
