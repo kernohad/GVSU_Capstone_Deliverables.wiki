@@ -2,7 +2,9 @@
 The Service Express Android application allows Service Express engineers to easily look up equipment information. It allows users to scan serial numbers from barcodes via images from the camera or gallery and then look up those serial numbers in the Service Express database. The database will return information to the application such as equipment information, tickets, services documents, and more.
 
 ## Introduction
-Service Express engineers used to use multiple excel spreadsheets and web apps when out servicing, supporting, or auditing at a customers site. They really needed one app that could replace all the other tools they were using. The android native app we built for them does just that. The main screen of the application is a scanner that allows the engineers to take a picture, upload a picture, or manually enter a bar code serial number. Based on that serial number alone, they can get all the equipment info, job aids, service documents, and ticket history. The mobile app also allows them to have all the auditing info in the same place. Engineers that are signed into the app will see which audits they currently have active and will allow them to record if they found the equipment on site and any notes while performing the audit. With this app, Service Express engineers will only need to take their mobile phone or tablet on-site with them and can work more efficiently. 
+Service Express engineers used to use multiple excel spreadsheets and web apps when out servicing, supporting, or auditing at a customers site. They really needed one app that could replace all the other tools they were using. The Android native app we built in Kotlin for them does just that. The main screen of the application is a scanner that allows the engineers to take a picture, upload a picture, or manually enter a barcode serial number. Based on that serial number alone the app pulls the equipment info, job aids, service documents, and ticket history from the Service Express REST API and database and displays it to the engineer.
+
+The mobile app also allows them to have all the auditing info in the same place. Engineers that are signed into the app will see which audits they currently have active and will allow them to record if they found the equipment on site and any notes while performing the audit. With this app, Service Express engineers will only need to take their mobile phone or tablet on-site with them and can work more efficiently. 
 
 ## Service Express Application:
 TODO: This section will contain the bulk of your report. The body of the report should have subsections detailing each major component of your system. Use drawings and illustrations where appropriate to improve the readability of your report.  You will likely be utilizing some of the material from your feasibility study in this final report, though you may need to revise it to reflect the actual implementation.  Your report body should also discuss non-functional requirements such as performance, security, etc. If a deployment involving actual users was achieved, you will want to include details on that (e.g. analytics gathered, user response). Be sure to highlight your two areas of technical growth.
@@ -28,6 +30,23 @@ TODO: Reflect on the 8 principles that you identified in the prospectus. For eac
 
 ## Teamwork Reflection
 TODO: Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
+
+Overall we worked very well as a team. Initially, Josh and Cameron, albeit in Java Android rather than Kotlin, had more mobile development experience than Dylan, but all were willing to learn! Tasks were assigned on a weekly basis solely bases on the tasks for the sprint. If someone didn't know how to perform one of the tasks that person would typically assign that task to themselves and tried to get it to work. This means that by the end of the project no one person was responsible for one major part of the application, all three of us created/designed screens, created recycler views and populated them from a JSON, made POST and GET calls to the REST API, fixed bugs, etc. This worked out well for us as we all wanted as much experience with the app as possible, which worked out very well for all of us.
+
+# Cameron
+Prior to this experience, I had never worked with agile development or Kotlin but had worked with mobile development on multiple android apps. A lot of time on this project was learning how to convert my outdated Java Android knowledge to Kotlin, which means I spend many hours on forums learning the differences. The lack of experience with agile development turned out to be not as big of a deal as initially thought, my two more-experienced partners were very helpful as were our contacts over at Service Express.
+
+Another lapse I found throughout the project was parsing JSON files in Kotlin using data classes.
+//TODO add more here later
+
+Because of this experience, I am much more ready for the real world with more projects. I learned that constant communication makes for a great project and a great atmosphere internally between us developers and between Service Express. Having to learn proper Git for a project this large has also prepared me for the future as what we had to do during this project will be how I use Git professionally, rather than the small samples we learn about in class.
+
+
+# Dylan
+
+
+# Josh
+
 
 ## Conclusions
 TODO: State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, the frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone? What should you have paid more attention to?
