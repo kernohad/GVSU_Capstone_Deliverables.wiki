@@ -9,9 +9,11 @@ TODO: This section will contain the bulk of your report. The body of the report 
 ### Scanner
 ![Scanner](https://i.imgur.com/eb16X2X.png)
 ### Knowledge Base Screen
-| [![Knowledge Base Screen - Info](https://i.imgur.com/yDsf1ex.png)] | [![Knowledge Base Screen - Job Aids](https://i.imgur.com/aE6JlDA.png)] |
+| ![Knowledge Base Screen - Info](https://i.imgur.com/yDsf1ex.png) | ![Knowledge Base Screen - Job Aids](https://i.imgur.com/aE6JlDA.png) |
 |:---:|:---:|
 ### Audits
+| ![Audits](https://i.imgur.com/J8yCznP.png) | ![Audits Detail](https://i.imgur.com/yZds57R.png) |
+|:---:|:---:|
 
 ## Software Engineering Code of Ethics and Professional Practice:
 TODO: Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
