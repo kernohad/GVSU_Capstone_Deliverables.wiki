@@ -9,7 +9,8 @@ TODO: This section will contain the bulk of your report. The body of the report 
 ### Scanner
 ![Scanner](https://i.imgur.com/eb16X2X.png)
 ### Knowledge Base Screen
-|[![Knowledge Base Screen - Info](https://i.imgur.com/yDsf1ex.png)] | [![Knowledge Base Screen - Job Aids](https://i.imgur.com/aE6JlDA.png)]|
+| [![Knowledge Base Screen - Info](https://i.imgur.com/yDsf1ex.png)] | [![Knowledge Base Screen - Job Aids](https://i.imgur.com/aE6JlDA.png)] |
+|:---:|:---:|
 ### Audits
 
 ## Software Engineering Code of Ethics and Professional Practice:
