@@ -33,7 +33,7 @@ TODO: Reflect on your experiences working on a team. How have you grown as profe
 
 Overall we worked very well as a team. Initially, Josh and Cameron, albeit in Java Android rather than Kotlin, had more mobile development experience than Dylan, but all were willing to learn! Tasks were assigned on a weekly basis solely bases on the tasks for the sprint. If someone didn't know how to perform one of the tasks that person would typically assign that task to themselves and tried to get it to work. This means that by the end of the project no one person was responsible for one major part of the application, all three of us created/designed screens, created recycler views and populated them from a JSON, made POST and GET calls to the REST API, fixed bugs, etc. This worked out well for us as we all wanted as much experience with the app as possible, which worked out very well for all of us.
 
-# Cameron
+### Cameron
 Prior to this experience, I had never worked with agile development or Kotlin but had worked with mobile development on multiple android apps. A lot of time on this project was learning how to convert my outdated Java Android knowledge to Kotlin, which means I spend many hours on forums learning the differences. The lack of experience with agile development turned out to be not as big of a deal as initially thought, my two more-experienced partners were very helpful as were our contacts over at Service Express.
 
 Another lapse I found throughout the project was parsing JSON files in Kotlin using data classes.
@@ -42,10 +42,10 @@ Another lapse I found throughout the project was parsing JSON files in Kotlin us
 Because of this experience, I am much more ready for the real world with more projects. I learned that constant communication makes for a great project and a great atmosphere internally between us developers and between Service Express. Having to learn proper Git for a project this large has also prepared me for the future as what we had to do during this project will be how I use Git professionally, rather than the small samples we learn about in class.
 
 
-# Dylan
+### Dylan
 
 
-# Josh
+### Josh
 
 
 ## Conclusions
