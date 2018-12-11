@@ -28,6 +28,28 @@ TODO: info here
 ## Software Engineering Code of Ethics and Professional Practice:
 TODO: Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
 
+**1.01.** Accept full responsibility for their own work.
+How does this look?
+
+**3.11.** Ensure adequate documentation, including significant problems discovered and
+solutions adopted, for any project on which they work.
+
+**3.13.** Be careful to use only accurate data derived by ethical and lawful means, and use it
+only in ways properly authorized.
+
+**7.03.** Credit fully the work of others and refrain from taking undue credit.
+
+**7.04.** Review the work of others in an objective, candid, and properly‐documented way.
+
+**8.02.** Improve their ability to create safe, reliable, and useful quality software at reasonable
+cost and within a reasonable time.
+
+**8.03.** Improve their ability to produce accurate, informative, and well‐written
+documentation.
+
+**8.04.** Improve their understanding of the software and related documents on which they
+work and of the environment in which they will be used.
+
 ## Teamwork Reflection
 TODO: Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
 
