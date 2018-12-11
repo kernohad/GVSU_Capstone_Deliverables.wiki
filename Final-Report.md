@@ -26,27 +26,38 @@ TODO: info here
 TODO: info here
 
 ## Software Engineering Code of Ethics and Professional Practice:
-TODO: Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
 
 **1.01.** Accept full responsibility for their own work.
 
-How does this look?
+The three of us have been very up-front with the work we've split amongst each other during presentations and when filling out our journals, as well as giving Service Express the credit they deserve by setting up the Jira board, the REST API, and the database we were going to be using.
 
 **3.11.** Ensure adequate documentation, including significant problems discovered and
 solutions adopted, for any project on which they work.
 
+All details of the app were included in the documentation we provided to Service Express.
+
 **3.13.** Be careful to use only accurate data derived by ethical and lawful means, and use it
 only in ways properly authorized.
 
+All data in the app was provided to us through the REST API and database Service Express provided. All three developers signed an NDA at the beginning of the semester stating that we were not allowed to abuse the data we retrieved from Service Express.
+
 **7.03.** Credit fully the work of others and refrain from taking undue credit.
 
+The three of us have been very up-front with the work we've split amongst each other during presentations and when filling out our journals, as well as giving Service Express the credit they deserve by setting up the Jira board, the REST API, and the database we were going to be using.
+
 **7.04.** Review the work of others in an objective, candid, and properly‐documented way.
+
+Every story point was peer-reviewed by the other two developers before being merged into the working developer branch, at the end of a sprint Service Express would peer-review the code of the entire sprint one final time before merging into the master branch.
 
 **8.02.** Improve their ability to create safe, reliable, and useful quality software at reasonable
 cost and within a reasonable time.
 
+The sprints we worked on were weekly, which meant every story point had to be completed within that week - we only ever let one story point get pushed back a week every other issue was completed on time.
+
 **8.03.** Improve their ability to produce accurate, informative, and well‐written
 documentation.
+
+Service Express requested full documentation of the application at the end of the project, we as a team worked on it to produce a brief technical document explaining how the application works.
 
 **8.04.** Improve their understanding of the software and related documents on which they
 work and of the environment in which they will be used.
