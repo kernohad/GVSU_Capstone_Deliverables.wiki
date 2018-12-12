@@ -30,7 +30,19 @@ TODO: info here
 | ![Audits](https://i.imgur.com/J8yCznP.png) | ![Audits Detail](https://i.imgur.com/yZds57R.png) |
 |:---:|:---:|
 
-TODO: info here
+#### Audit Base Screen
+This screen has two portions, active audits, and recently closed audits. 
+
+The active audits will display any audits currently active by the engineer currently logged in, as well as showing how many days (Call Age) the audit has been active. The ticket will appear in three different colors depending on how long it has been active, green if less than 10 days, yellow if it is between 10 days and 25 days, and red if above 25 days. The service ticket number can be selected to open up more details on the audit, the Audit Detail screen.
+
+The recently closed audits shows the last 10 audits closed by the engineer currently logged in.
+
+
+#### Audit Detail Screen
+This screen displays the customer information as well as a list of equipment associated with the specific audit. 
+
+Each item in the equipment list will show the equipment info, as well as a checkbox indicating the equipment was found and a section to enter audit notes for that given equipment. Each piece of equipment has their own submit button to send the audit info back to the database. 
+
 
 ## Software Engineering Code of Ethics and Professional Practice:
 
