@@ -11,7 +11,14 @@ TODO: This section will contain the bulk of your report. The body of the report 
 ### Scanner
 ![Scanner](https://i.imgur.com/eb16X2X.png)
 
-TODO: info here
+The scanner screen serves the purpose of scanning a barcode and retrieving data on the serial number found/entered. There are three ways to get a scan, manually entering the serial number, using the camera button, and using a photo on the phone with a barcode in it.
+
+Manually entering the serial number: If a barcode cannot be read it is possible to manually enter the serial number into the serial number box directly. After a valid barcode is entered into the box, press the ‘search’ button to begin. If the serial number is not found a message stating that “Equipment not found” will be displayed, if the serial number is found, the Knowledge screen will be loaded.
+
+Using the camera button: Pressing the camera button will open the phone’s camera, allowing the user to take a picture of a barcode. When a picture is taken the user is presented with two options, accept and redo. Redo allows for another picture to be taken, while accept will submit the picture and try to find a barcode in it. If one is found and the serial number found, the Knowledge screen will be loaded. Otherwise an error message will be displayed instead.
+
+Using a photo from the phone’s gallery: Pressing the gallery button will open up a menu for the user to select a picture from their phone, when one is selected and submitted, a barcode will try to be read. If a barcode is found and the serial number is found, the Knowledge screen will be loaded. Otherwise an error message will be displayed instead.
+
 
 ### Knowledge Base Screen
 | ![Knowledge Base Screen - Info](https://i.imgur.com/yDsf1ex.png) | ![Knowledge Base Screen - Job Aids](https://i.imgur.com/aE6JlDA.png) |
