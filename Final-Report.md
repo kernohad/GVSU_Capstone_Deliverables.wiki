@@ -111,8 +111,6 @@ Service Express requested full documentation of the application at the end of th
 work and of the environment in which they will be used.
 
 ## Teamwork Reflection
-TODO: Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
-
 Overall we worked very well as a team. Initially, Josh and Cameron, albeit in Java Android rather than Kotlin, had more mobile development experience than Dylan, but all were willing to learn! Tasks were assigned on a weekly basis solely based on the tasks for the sprint. If someone didn't know how to perform one of the tasks that person would typically assign that task to themselves and tried to get it to work. This means that by the end of the project no one person was responsible for one major part of the application, all three of us created/designed screens, created recycler views and populated them from a JSON, made POST and GET calls to the REST API, fixed bugs, etc. This worked out well for us as we all wanted as much experience with the app as possible, which worked out very well for all of us.
 
 ## Areas of Technical Growth
@@ -132,8 +130,4 @@ Working so close with Service Express has also been great. From weekly remote sp
 A lot of the technical growth that I experienced with this project was learning the Kotlin language and experiencing one week sprints. Everything else that I did with this project I already had experience with through an existing work environment or through teaching myself. Overall however, it was a great way to learn how to manage a project like this under smaller time constraints.
 
 ## Conclusions
-TODO: A bit more here?
-
-REMOVE THIS PARAGRAPH: State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, the frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone? What should you have paid more attention to?
-
 All in all, it was a great project. We all learned many new skills and got great real world experience. We did not face too many difficulties a long the way, mostly just minor bugs. That was mainly due to SEI providing impeccable project management and constant communication. We do not plan to continue work on this project since it is property of SEI, but they have expressed interest in building on it, adding new features and rolling it out to their internal team.
