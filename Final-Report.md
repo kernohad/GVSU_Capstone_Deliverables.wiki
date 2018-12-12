@@ -129,7 +129,7 @@ Working so close with Service Express has also been great. From weekly remote sp
 
 
 ### Josh
-
+A lot of the technical growth that I experienced with this project was learning the Kotlin language and experiencing one week sprints. Everything else that I did with this project I already had experience with through an existing work environment or through teaching myself. Overall however, it was a great way to learn how to manage a project like this under smaller time constraints.
 
 ## Conclusions
 TODO: A bit more here?
