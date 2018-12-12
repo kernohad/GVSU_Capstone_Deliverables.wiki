@@ -120,9 +120,12 @@ Created blurred images of production app for report/presentation. Also started w
 ### 11/25/2018 (1 Hour)
 Worked on report/presentation and the poster. 
 
-### 12/11/2018 (1 Hour)
+### 12/10/2018 (1 Hour)
 Worked on final report.
 
-Total Hours: 59
+### 12/11/2018 (1 Hour)
+Finished final report.
+
+Total Hours: 60
 ---
 
