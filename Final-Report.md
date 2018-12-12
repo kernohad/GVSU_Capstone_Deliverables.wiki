@@ -9,7 +9,9 @@ The mobile app also allows them to have all the auditing info in the same place.
 ## Service Express Application:
 TODO: This section will contain the bulk of your report. The body of the report should have subsections detailing each major component of your system. Use drawings and illustrations where appropriate to improve the readability of your report.  You will likely be utilizing some of the material from your feasibility study in this final report, though you may need to revise it to reflect the actual implementation.  Your report body should also discuss non-functional requirements such as performance, security, etc. If a deployment involving actual users was achieved, you will want to include details on that (e.g. analytics gathered, user response). Be sure to highlight your two areas of technical growth.
 ### Scanner
-![Scanner](https://i.imgur.com/eb16X2X.png)
+| ![Scanner](https://i.imgur.com/eb16X2X.png) |
+|:---:|
+|Figure 1: Scanner Screen |
 
 The scanner screen serves the purpose of scanning a barcode and retrieving data on the serial number found/entered. There are three ways to get a scan, manually entering the serial number, using the camera button, and using a photo on the phone with a barcode in it.
 
@@ -23,12 +25,14 @@ Using a photo from the phone’s gallery: Pressing the gallery button will open 
 ### Knowledge Base Screen
 | ![Knowledge Base Screen - Info](https://i.imgur.com/yDsf1ex.png) | ![Knowledge Base Screen - Job Aids](https://i.imgur.com/aE6JlDA.png) |
 |:---:|:---:|
+|Figure 2: Knowledge Base Screen - Information Tab|Figure 3: Knowledge Base Screen - Job Aids Tab|
 
 TODO: info here
 
 ### Audits
 | ![Audits](https://i.imgur.com/J8yCznP.png) | ![Audits Detail](https://i.imgur.com/yZds57R.png) |
 |:---:|:---:|
+|Figure 4: Audits Base Screen|Figure 5: Audits Detail Screen|
 
 #### Audit Base Screen
 This screen has two portions, active audits, and recently closed audits. 
