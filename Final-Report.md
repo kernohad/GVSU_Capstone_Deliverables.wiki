@@ -27,7 +27,7 @@ Using a photo from the phone’s gallery: Pressing the gallery button will open 
 |:---:|:---:|
 |Figure 2: Knowledge Base Screen - Information Tab|Figure 3: Knowledge Base Screen - Job Aids Tab|
 
-The purpose of this screen is to give all details on a particular piece of equipment. Getting to this page requires a successful entry of a serial number from the Scanner Screen. There is a navigation bar that is navigable by tapping the individual items in the bar, or by swiping left/right. Above the navigation bar is a little bit of information about the piece of equipment. This is the name of the piece of equipment, a picture (if found), as well as if it is currently on contract.
+The purpose of this screen is to give all details on a particular piece of equipment. Getting to this page requires a successful entry of a serial number from the Scanner Screen. There is a navigation bar that is navigable by tapping the individual items in the bar, or by swiping left/right. Above the navigation bar is a little bit of information about the piece of equipment. This is the name of the piece of equipment, a picture (if found), as well as if it is currently on contract. The Knowledge Base Screen is broken up into various tabs as follows:
 
 #### Information
 Displayed on this screen is a information attached to the piece of equipment. Displayed is the items manufacturer, category, type, model number, and platform family.
