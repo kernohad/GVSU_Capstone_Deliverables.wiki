@@ -119,9 +119,6 @@ Overall we worked very well as a team. Initially, Josh and Cameron, albeit in Ja
 ### Cameron
 Prior to this experience, I had never worked with agile development or Kotlin but had worked with mobile development on multiple android apps. A lot of time on this project was learning how to convert my outdated Java Android knowledge to Kotlin, which means I spend many hours on forums learning the differences. The lack of experience with agile development turned out to be not as big of a deal as initially thought, my two more-experienced partners were very helpful as were our contacts over at Service Express.
 
-Another lapse I found throughout the project was parsing JSON files in Kotlin using data classes.
-//TODO add more here later
-
 Because of this experience, I am much more ready for the real world with more projects. I learned that constant communication makes for a great project and a great atmosphere internally between us developers and between Service Express. Having to learn proper Git for a project this large has also prepared me for the future as what we had to do during this project will be how I use Git professionally, rather than the small samples we learn about in class.
 
 
