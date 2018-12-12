@@ -27,7 +27,31 @@ Using a photo from the phone’s gallery: Pressing the gallery button will open 
 |:---:|:---:|
 |Figure 2: Knowledge Base Screen - Information Tab|Figure 3: Knowledge Base Screen - Job Aids Tab|
 
-TODO: info here
+The purpose of this screen is to give all details on a particular piece of equipment. Getting to this page requires a successful entry of a serial number from the Scanner Screen. There is a navigation bar that is navigable by tapping the individual items in the bar, or by swiping left/right. Above the navigation bar is a little bit of information about the piece of equipment. This is the name of the piece of equipment, a picture (if found), as well as if it is currently on contract.
+
+#### Information
+Displayed on this screen is a information attached to the piece of equipment. Displayed is the items manufacturer, category, type, model number, and platform family.
+
+#### Job Aids
+Displayed on this screen is a list of job aids attached to the piece of equipment. Each job aid is broken down into model, file name, and created date. The model and created date will display the model number and created date of the job aid attached to the piece of equipment. The file name will contain a link to download the file to the user’s phone if tapped.
+
+#### Service Documents
+Displayed on this screen is a list of service documents attached to the piece of equipment. Tapping on any of the documents will download them to the user’s phone.
+
+#### Notes
+Displayed on this screen is any notes attached to the piece of equipment. The display is broken up into four parts, agreement id, service notes, dispatch notes, and serial number.
+
+#### Ticket History
+Ticket History Base Screen
+This screen displays a list of all the past service and support tickets associated with this piece of equipment. Each item in the list will show the ticket number, ticket type (service or support), ticket status, and the call date.
+
+The ticket number field is a clickable link which will open up the ticket details when clicked. The detail page shown when clicked is dependent on the ticket type, either service or support.
+Ticket History Details
+This screen shows the specific details of a given ticket.  
+
+The service detail screen is broken up into three main sections: Customer Information, Ticket Information, and Service Information.
+
+The support detail screen is broken up into three main sections: Customer Information, Ticket Information, and Support Information.
 
 ### Audits
 | ![Audits](https://i.imgur.com/J8yCznP.png) | ![Audits Detail](https://i.imgur.com/yZds57R.png) |
