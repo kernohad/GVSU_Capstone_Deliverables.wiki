@@ -128,7 +128,7 @@ Because of this experience, I am much more ready for the real world with more pr
 ### Dylan
 This project was a great learning experience for me. I got to learn so much about mobile development and had very supportive teammates that helped me along the way if I needed it. It was great to learn and work in Kotlin and I think its a valuable skill to add to my toolbox. I also learned a lot about integrating an API and parsing JSON objects, which I know will be useful in the future. 
 
-Working so close with Service Express has also been great. It really gave me another glimpse into the industry world before diving into my career. The constant communication between SEI and my fellow teammates really paid off with a smooth development process.  
+Working so close with Service Express has also been great. From weekly remote sprint planning and reviews, to a few times on-site meetings with the stakeholders, I feel like I really got a glimpse into the industry world before diving into my career. The constant communication between SEI and my fellow teammates really paid off with a smooth development process. Although it may have spoiled me, I sure know what to look for as I start my career. 
 
 
 ### Josh
