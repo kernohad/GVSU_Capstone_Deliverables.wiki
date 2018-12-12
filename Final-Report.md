@@ -7,7 +7,7 @@ Service Express engineers used to use multiple excel spreadsheets and web apps w
 The mobile app also allows them to have all the auditing info in the same place. Engineers that are signed into the app will see which audits they currently have active and will allow them to record if they found the equipment on site and any notes while performing the audit. With this app, Service Express engineers will only need to take their mobile phone or tablet on-site with them and can work more efficiently. 
 
 ## Service Express Application:
-TODO: Talk about app as a whole, how we used Firebase ML kit for scanner. How all info to populate screens is pulled from SEI backend they managed. 
+The application utilizes the Firebase ML (Machine Learning) Kit to decode barcodes into usable serial numbers by performing the decoding on the phone itself so no cloud dependency exists. The rest of the information that is used within the application is either sent or retrieved from SEI's endpoints and displayed to the user in a user-friendly format.
 
 ### Scanner
 | ![Scanner](https://i.imgur.com/eb16X2X.png) |
