@@ -7,7 +7,8 @@ Service Express engineers used to use multiple excel spreadsheets and web apps w
 The mobile app also allows them to have all the auditing info in the same place. Engineers that are signed into the app will see which audits they currently have active and will allow them to record if they found the equipment on site and any notes while performing the audit. With this app, Service Express engineers will only need to take their mobile phone or tablet on-site with them and can work more efficiently. 
 
 ## Service Express Application:
-TODO: This section will contain the bulk of your report. The body of the report should have subsections detailing each major component of your system. Use drawings and illustrations where appropriate to improve the readability of your report.  You will likely be utilizing some of the material from your feasibility study in this final report, though you may need to revise it to reflect the actual implementation.  Your report body should also discuss non-functional requirements such as performance, security, etc. If a deployment involving actual users was achieved, you will want to include details on that (e.g. analytics gathered, user response). Be sure to highlight your two areas of technical growth.
+TODO: Talk about app as a whole, how we used Firebase ML kit for scanner. How all info to populate screens is pulled from SEI backend they managed. 
+
 ### Scanner
 | ![Scanner](https://i.imgur.com/eb16X2X.png) |
 |:---:|
